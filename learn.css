@@ -1,0 +1,65 @@
+body {
+  background-color: #d946ef;
+
+  font-family: "Arial Black", Arial, sans-serif;
+  background-image:
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
+    linear-gradient(
+      135deg,
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
+    );
+
+  background-size:
+    20px 20px,
+    35px 35px,
+    45px 45px,
+    30px 30px,
+    100% 100%;
+
+  background-position:
+    0 0,
+    12px 8px,
+    20px 15px,
+    5px 18px,
+    0 0;
+
+  background-attachment: fixed;
+}
+
+.learn{
+    width:70%;
+    height:80%;
+    background-color:#f09ab7;
+    position: absolute;
+    top:15%;
+    left:15%;
+    font-size:70%;
+    text-align:center
+}
+
+.welcome {
+    margin: 12px 0 28px;
+}
+
+.top{
+    height:8%;
+    width:100%;
+    background-color:#77f5e0;
+}
+
+h5{
+    font-size:200%;
+    
+}
+
+p{
+    color:white
+}
