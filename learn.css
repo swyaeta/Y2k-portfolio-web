@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
 body {
   background-color: #d946ef;
 
@@ -36,13 +37,12 @@ body {
 
 .learn{
     width:70%;
-    height:80%;
-    background-color:#f09ab7;
+    height:150%;
+    background-color:#f2d0d8;
     position: absolute;
     top:15%;
     left:15%;
-    font-size:70%;
-    text-align:center
+    font-size:70%
 }
 
 .welcome {
@@ -50,16 +50,61 @@ body {
 }
 
 .top{
-    height:8%;
+    height:5%;
     width:100%;
-    background-color:#77f5e0;
+    background-color:rgb(140, 209, 211);
 }
 
 h5{
-    font-size:200%;
+    font-size:300%;
+    font-family: 'Monoton', cursive;
+    color:rgb(188, 102, 209);
+    text-align:center
+
     
 }
 
 p{
-    color:white
+    color: rgb(109, 8, 176);
+    font-family: cursive;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 12px auto;      
+    padding: 0 24px;      
+    max-width: 90%;        
+   
+}
+
+h6{
+    font-size:300%;
+    font-family: 'Monoton', cursive;
+    color:rgb(188, 102, 209);
+    text-align:center
+}
+
+
+.learn2{
+    width:70%;
+    height:150%;
+    background-color:#f2d0d8;
+    position: absolute;
+    top:185%;
+    left:15%;
+    font-size:70%
+}
+   
+h2{
+    font-size:350%;
+    font-family: 'Monoton', cursive;
+    color:rgb(245, 248, 154);
+    text-align:center;
+    margin-top:-40px
+}
+
+h3{
+    font-size:250%;
+    font-family: 'Monoton', cursive;
+    color:rgb(136, 91, 161);
+    text-align:center;
+    margin-top:-20px
 }
