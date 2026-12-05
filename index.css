@@ -1,19 +1,20 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
 body {
-  background-color: #ff8de8;
+  background-color: #d946ef;
   background-image:
-    radial-gradient(circle, #ffffff 1.2px, transparent 2px),
-    radial-gradient(circle, #ffddff 2px, transparent 3px),
-    radial-gradient(circle, #7b2cff 2px, transparent 3px),
-    radial-gradient(circle, #00eaff 2px, transparent 3px),
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
     linear-gradient(
       135deg,
-      #ff35d3 0%,
-      #ff9bea 25%,
-      #e85bff 50%,
-      #ffb4ed 75%,
-      #ff45c8 100%
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
     );
 
   background-size:
@@ -250,6 +251,28 @@ a{
 }
 
 .main3{
+    width: 15%;
+    height:30%;
+    background-color:#f0f7c2;
+    position: absolute;
+    top:125%;
+    left:73%;
+    border-radius:40px;
+    border:6px rgb(112, 214, 236) solid;
+    align-items:center;
+    justify-content:center;
+    display:flex
+}
+
+a{
+    text-decoration: none;
+    color:rgb(204, 19, 111);
+    font-family: 'Monoton', cursive;
+    font-size: 27px
+}
+
+
+.main4{
     width: 15%;
     height:30%;
     background-color:#f0f7c2;
