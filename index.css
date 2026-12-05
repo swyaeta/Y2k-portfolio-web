@@ -327,14 +327,24 @@ a{
 
 .learn{
     width: 65%;
-    height:70%;
-    background-color:#f0f7c2;
+    height:120%;
+    background-color:#f3b5e9;
     position: absolute;
     top:25%;
     left:16%;
-    border-radius:40px;
-    border:6px rgb(112, 214, 236) solid;
-    align-items:center;
-    justify-content:center;
-    display:flex
+    text-align:center;
+}
+
+h5{
+    font-size:180%;
+    color:rgb(140, 205, 215);
+    font-family: Arial black;
+    
+}
+
+
+.learn p{
+    font-size:100%;
+    color:rgb(14, 14, 13);
+    font-family: Arial black;
 }
