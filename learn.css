@@ -121,6 +121,7 @@ h3{
     
 
 }
+
 .top1{
     height:5%;
     width:100%;
@@ -157,18 +158,190 @@ a{
 
 .pro2{
     background-color:rgb(247, 244, 214);
-    width:25%;
-    height:59%;
+    width:16%;
+    height:74%;
     position:absolute;
     top:20%;
-    left:30%;
+    left:22%;
 
 }
 
 .pro2 img{
-    width:60%;
-    height:40%;
-    margin-left:20%
+    width:70%;
+    height:50%;
+    margin-left:11%
     
 
+}
+
+.p2{
+    width:100%;
+    height:16%;
+    background-color:white;
+    margin-top:6%;
+    text-align:center;
+    color:rgb(172, 113, 165);
+    font-size:90%
+}
+
+.try2{
+    width:18%;
+    height:4%;
+    background-color:white;
+    position:absolute;
+    top:93%;
+    left:40%;
+    border:2px solid aqua;
+    text-align:center
+}
+
+.pro3{
+    background-color:rgb(247, 244, 214);
+    width:16%;
+    height:74%;
+    position:absolute;
+    top:20%;
+    left:42%;
+
+}
+
+.pro3 img{
+    width:100%;
+    height:80%;
+    margin-left:11%
+    
+
+}
+
+.p3{
+    width:100%;
+    height:13%;
+    background-color:white;
+    margin-top:6%;
+    text-align:center;
+    color:rgb(172, 113, 165);
+    font-size:100%
+}
+
+.try3{
+    width:18%;
+    height:4%;
+    background-color:white;
+    position:absolute;
+    top:93%;
+    left:40%;
+    border:2px solid aqua;
+    text-align:center
+}
+
+.pro4{
+    background-color:rgb(247, 244, 214);
+    width:16%;
+    height:74%;
+    position:absolute;
+    top:20%;
+    left:62%;
+
+}
+
+.pro4 img{
+    width:79%;
+    height:50%;
+    margin-left:11%
+    
+
+}
+
+.p4{
+    width:100%;
+    height:13%;
+    background-color:white;
+    margin-top:6%;
+    text-align:center;
+    color:rgb(172, 113, 165);
+    font-size:100%
+}
+
+
+.try4{
+    width:18%;
+    height:4%;
+    background-color:white;
+    position:absolute;
+    top:93%;
+    left:40%;
+    border:2px solid aqua;
+    text-align:center
+}
+
+
+.pro5{
+    background-color:rgb(247, 244, 214);
+    width:16%;
+    height:74%;
+    position:absolute;
+    top:20%;
+    left:82%;
+
+}
+
+.pro5 img{
+    width:78%;
+    height:50%;
+    margin-left:11%
+    
+
+}
+
+.try5{
+    width:18%;
+    height:4%;
+    background-color:white;
+    position:absolute;
+    top:93%;
+    left:40%;
+    border:2px solid aqua;
+    text-align:center
+}
+
+.p5{
+    width:100%;
+    height:13%;
+    background-color:white;
+    margin-top:6%;
+    text-align:center;
+    color:rgb(172, 113, 165);
+    font-size:100%
+}
+
+
+.image-switch {
+    width: 80%;
+    height: 50%;
+    margin: 0 auto;
+    position: relative;
+    cursor: pointer;
+}
+
+.image-switch img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;   /* stretches like your original, instead of contain */
+    margin: 0;
+    transition: opacity 0.4s ease;
+}
+
+.image-switch .bw {
+    display: block;
+}
+
+.image-switch .color {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.image-switch:hover .color {
+    opacity: 1;
 }
