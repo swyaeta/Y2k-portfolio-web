@@ -1,0 +1,104 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
+body {
+  background-color: #b5daf7
+}
+
+
+h3{
+    font-size:250%;
+    font-family: 'Monoton', cursive;
+    color:rgb(147, 38, 249);
+    margin-top:20px; 
+    text-align:center
+}
+
+p{
+    color:#f755c9;
+    margin-top:-20px; 
+    text-align:center;
+    font-family: 'Monoton', cursive;        
+}
+
+
+h4{
+    font-size:120%;
+    font-family:cursive;
+    color:rgb(0, 0, 0);
+    text-align:center
+}  
+
+
+.pic1 {
+    width: 72%;
+    height: 75%;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    position: absolute;
+    top:60%;
+    left:15%;
+    background-color: #b5daf7    
+}
+
+.pic1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.pic2 {
+    width: 72%;
+    height: 75%;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    position: absolute;
+    top:150%;
+    left:15%
+}
+
+.pic2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.pic3 {
+    width: 72%;
+    height: 75%;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    position: absolute;
+    top:250%;
+    left:15%
+}
+
+.pic3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.pic4 {
+    width: 72%;
+    height: 75%;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: white;
+    position: absolute;
+    top:350%;
+    left:15%
+}
+
+.pic4 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

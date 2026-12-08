@@ -234,7 +234,7 @@ h4{
     height:6%;
     background-color:#f4c6e1;
     position: absolute;
-    top:210%;
+    top:190%;
     left:10%;
     border:6px rgba(116, 23, 193, 0.938) solid;
     align-items:center;
@@ -249,7 +249,7 @@ h4{
     height:6%;
     background-color:#f4c6e1;
     position: absolute;
-    top:210%;
+    top:190%;
     left:25%;
     border:6px rgba(116, 23, 193, 0.938) solid;
     align-items:center;
@@ -263,7 +263,7 @@ h4{
     height:6%;
     background-color:#f4c6e1;
     position: absolute;
-    top:210%;
+    top:190%;
     left:40%;
     border:6px rgba(116, 23, 193, 0.938) solid;
     align-items:center;
@@ -277,7 +277,7 @@ h4{
     height:32%;
     background-color:#ffb1fb;
     position: absolute;
-    top:143%;
+    top:135%;
     left:15%;
     align-items:center;
     justify-content:center;
@@ -285,7 +285,7 @@ h4{
 }
 
 .main5 a{
-    font-size:130%;
+    font-size:150%;
     color:rgb(252, 6, 199);
     text-align:center;
 }
@@ -295,7 +295,7 @@ h4{
     height:6%;
     background-color:#f4c6e1;
     position: absolute;
-    top:210%;
+    top:190%;
     left:70%;
     border:6px rgba(116, 23, 193, 0.938) solid;
     align-items:center;
@@ -315,7 +315,7 @@ a{
     height:6%;
     background-color:#f4c6e1;
     position: absolute;
-    top:210%;
+    top:190%;
     left:85%;
     border:6px rgba(116, 23, 193, 0.938) solid;
     align-items:center;
@@ -328,7 +328,7 @@ a{
     height:32%;
     background-color:#ffb1fb;
     position: absolute;
-    top:143%;
+    top:135%;
     left:60%;
     align-items:center;
     justify-content:center;
@@ -336,7 +336,7 @@ a{
 }
 
 .main8 a{
-    font-size:130%;
+    font-size:150%;
     color:rgb(252, 6, 199);
     text-align:center;
 } 
@@ -387,9 +387,9 @@ h5{
 .top1{
     height:8%;
     width:24%;
-    background-color:rgb(141, 127, 131);
+    background-color:rgb(169, 114, 203);
     position: absolute;
-    top:137%;
+    top:130%;
     left:15%;
     color:rgb(29, 17, 29);
     font-family: arial black;
@@ -400,9 +400,9 @@ h5{
 .top2{
     height:8%;
     width:24%;
-    background-color:rgb(141, 127, 131);
+    background-color:rgb(166, 114, 203);
     position: absolute;
-    top:137%;
+    top:130%;
     left:60%;
     color:rgb(29, 17, 29);
     font-family: arial black
