@@ -4,8 +4,12 @@
 
 #### THis has three pages
 
-### 1 - Main page 
-### 2 - Inro page
-### 3 - Library page
+### 1 - Main page ( the starting)
+### 2 - Inro page ( it has my top projects)
+### 3 - Library page ( random 4 phptos)
 
 
+## Built With
+- HTML
+- CSS
+- JavaScript
