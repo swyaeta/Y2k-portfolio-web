@@ -2,6 +2,10 @@
 
 ### This is a breif portfoilo website that I made to list everything about me, it includes my intro and my projects, some random photos and a ascii cat whose tail spreads glitter around ur mouse.
 
+
+### Project-link:https://swyaeta.github.io/Y2k-portfolio-web/
+
+
 #### THis has three pages
 
 ### 1 - Main page ( the starting)
