@@ -1,12 +1,18 @@
 # Y2k-portfolio-web
 
-### This is a breif portfoilo webiste that I made to list everything about me.
+### This is a breif portfoilo website that I made to list everything about me, it includes my intro and my projects, some random photos and a ascii cat whose tail spreads glitter around ur mouse.
 
 #### THis has three pages
 
 ### 1 - Main page ( the starting)
 ### 2 - Inro page ( it has my top projects)
 ### 3 - Library page ( random 4 phptos)
+
+## Some page pics:
+<img width="1770" height="859" alt="Screenshot (2076)" src="https://github.com/user-attachments/assets/fe965e77-316f-4a57-aec4-d919e8f44e8b" />
+
+<img width="1779" height="842" alt="Screenshot (2077)" src="https://github.com/user-attachments/assets/696cfee2-0370-4ab2-b466-68f0f53a2023" />
+
 
 
 ## Built With
