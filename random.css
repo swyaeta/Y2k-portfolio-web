@@ -1,20 +1,52 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
 body {
-  background-color: #b5daf7
+  background-color: #d946ef;
+
+  font-family: "Arial Black", Arial, sans-serif;
+  background-image:
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
+    linear-gradient(
+      135deg,
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
+    );
+
+  background-size:
+    20px 20px,
+    35px 35px,
+    45px 45px,
+    30px 30px,
+    100% 100%;
+
+  background-position:
+    0 0,
+    12px 8px,
+    20px 15px,
+    5px 18px,
+    0 0;
+
+  background-attachment: fixed;
 }
 
 
 h3{
     font-size:250%;
     font-family: 'Monoton', cursive;
-    color:rgb(147, 38, 249);
+    color:rgb(38, 207, 249);
     margin-top:20px; 
     text-align:center
 }
 
 p{
-    color:#f755c9;
+    color:#f7dc55;
     margin-top:-20px; 
     text-align:center;
     font-family: 'Monoton', cursive;        
@@ -34,11 +66,43 @@ h4{
     height: 75%;
     overflow: hidden;
     border-radius: 15px;
-    background-color: white;
     position: absolute;
     top:60%;
     left:15%;
-    background-color: #b5daf7    
+    body {
+  background-color: #d946ef;
+  font-family: "Arial Black", Arial, sans-serif;
+  background-image:
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
+    linear-gradient(
+      135deg,
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
+    );
+
+  background-size:
+    20px 20px,
+    35px 35px,
+    45px 45px,
+    30px 30px,
+    100% 100%;
+
+  background-position:
+    0 0,
+    12px 8px,
+    20px 15px,
+    5px 18px,
+    0 0;
+
+  background-attachment: fixed;
+} 
 }
 
 .pic1 img {
@@ -53,10 +117,43 @@ h4{
     height: 75%;
     overflow: hidden;
     border-radius: 15px;
-    background-color: white;
     position: absolute;
-    top:150%;
-    left:15%
+    top:160%;
+    left:15%;
+    body {
+  background-color: #d946ef;
+  font-family: "Arial Black", Arial, sans-serif;
+  background-image:
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
+    linear-gradient(
+      135deg,
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
+    );
+
+  background-size:
+    20px 20px,
+    35px 35px,
+    45px 45px,
+    30px 30px,
+    100% 100%;
+
+  background-position:
+    0 0,
+    12px 8px,
+    20px 15px,
+    5px 18px,
+    0 0;
+
+  background-attachment: fixed;
+} 
 }
 
 .pic2 img {
@@ -71,10 +168,43 @@ h4{
     height: 75%;
     overflow: hidden;
     border-radius: 15px;
-    background-color: white;
     position: absolute;
-    top:250%;
-    left:15%
+    top:260%;
+    left:15%;
+   body {
+  background-color: #d946ef;
+  font-family: "Arial Black", Arial, sans-serif;
+  background-image:
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
+    linear-gradient(
+      135deg,
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
+    );
+
+  background-size:
+    20px 20px,
+    35px 35px,
+    45px 45px,
+    30px 30px,
+    100% 100%;
+
+  background-position:
+    0 0,
+    12px 8px,
+    20px 15px,
+    5px 18px,
+    0 0;
+
+  background-attachment: fixed;
+}     
 }
 
 .pic3 img {
@@ -90,10 +220,43 @@ h4{
     height: 75%;
     overflow: hidden;
     border-radius: 15px;
-    background-color: white;
     position: absolute;
-    top:350%;
-    left:15%
+    top:360%;
+    left:15%;
+   body {
+  background-color: #d946ef;
+  font-family: "Arial Black", Arial, sans-serif;
+  background-image:
+    linear-gradient(#ffffff 1.5px, transparent 1.5px),
+    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
+    linear-gradient(#a855f7 2px, transparent 2px),
+    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
+    linear-gradient(
+      135deg,
+      #ec4899 0%,
+      #d946ef 20%,
+      #a855f7 40%,
+      #c084fc 60%,
+      #f0abfc 80%,
+      #ec4899 100%
+    );
+
+  background-size:
+    20px 20px,
+    35px 35px,
+    45px 45px,
+    30px 30px,
+    100% 100%;
+
+  background-position:
+    0 0,
+    12px 8px,
+    20px 15px,
+    5px 18px,
+    0 0;
+
+  background-attachment: fixed;
+}     
 }
 
 .pic4 img {
