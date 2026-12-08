@@ -13,6 +13,7 @@
 
 <img width="1779" height="842" alt="Screenshot (2077)" src="https://github.com/user-attachments/assets/696cfee2-0370-4ab2-b466-68f0f53a2023" />
 
+<img width="1920" height="1080" alt="Screenshot (2078)" src="https://github.com/user-attachments/assets/67bd67f5-eea8-4a68-979f-c17f076c1539" />
 
 
 ## Built With
