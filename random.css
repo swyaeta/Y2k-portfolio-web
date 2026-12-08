@@ -1,267 +1,229 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
+
 body {
-  background-color: #d946ef;
-
-  font-family: "Arial Black", Arial, sans-serif;
-  background-image:
-    linear-gradient(#ffffff 1.5px, transparent 1.5px),
-    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
-    linear-gradient(#a855f7 2px, transparent 2px),
-    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
-    linear-gradient(
-      135deg,
-      #ec4899 0%,
-      #d946ef 20%,
-      #a855f7 40%,
-      #c084fc 60%,
-      #f0abfc 80%,
-      #ec4899 100%
-    );
-
-  background-size:
-    20px 20px,
-    35px 35px,
-    45px 45px,
-    30px 30px,
-    100% 100%;
-
-  background-position:
-    0 0,
-    12px 8px,
-    20px 15px,
-    5px 18px,
-    0 0;
-
-  background-attachment: fixed;
+    margin: 0;
+    min-height: 1520px;
+    background-color: #f5f2eb;
+    font-family: "Arial Black", Arial, sans-serif;
+    background-image:
+        repeating-radial-gradient(
+            circle at 18% 28%,
+            rgba(244, 154, 194, 0.34) 0 8px,
+            #ffb1fb 8px 18px,
+            rgba(255, 177, 251, 0.24) 24px 36px,
+            transparent 36px 54px
+        ),
+        repeating-radial-gradient(
+            circle at 76% 64%,
+            rgba(242, 138, 186, 0.30) 0 10px,
+            rgba(247, 165, 231, 0.68) 10px 18px,
+            transparent 28px 48px
+        ),
+        conic-gradient(
+            from 25deg at 45% 42%,
+            rgba(244, 154, 194, 0.22),
+            rgba(245, 242, 235, 0.55),
+            rgba(255, 177, 251, 0.25),
+            rgba(245, 242, 235, 0.60),
+            rgba(244, 154, 194, 0.22)
+        ),
+        linear-gradient(155deg, #f7f3ec 0%, #fce7f3 55%, #f5f2eb 100%);
+    background-size:
+        420px 420px,
+        520px 520px,
+        100% 100%,
+        100% 100%;
+    background-attachment: fixed;
+    overflow-x: hidden;
 }
 
-
-h3{
-    font-size:250%;
+h3 {
+    font-size: 250%;
     font-family: 'Monoton', cursive;
-    color:rgb(38, 207, 249);
-    margin-top:20px; 
-    text-align:center
+    color: #f8ee83;
+    text-shadow: 2px 2px 0px #ffffff, 4px 4px 0px #5c0a38;
+    margin-top: 20px;
+    text-align: center;
 }
 
-p{
-    color:#f7dc55;
-    margin-top:-20px; 
-    text-align:center;
-    font-family: 'Monoton', cursive;        
+p {
+    color: #0a0202;
+    margin-top: -20px;
+    text-align: center;
+    font-family: 'Monoton', cursive;
 }
 
+h4 {
+    font-size: 120%;
+    font-family: cursive;
+    color: #5c0a38;
+    text-align: center;
+    margin: 10px 0 0 0;
+}
 
-h4{
-    font-size:120%;
-    font-family:cursive;
-    color:rgb(0, 0, 0);
-    text-align:center
-}  
+.polaroid {
+    background: #ffffff;
+    border: 3px solid #faf4ad;
+    box-shadow: 6px 6px 0px #f8ee83;
+    padding: 12px 12px 15px 12px;
+    width: 260px;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
 
-
-.pic1 {
-    width: 72%;
-    height: 75%;
+.photo-box {
+    width: 100%;
+    height: 220px;
+    border: 2px solid #1a0933;
     overflow: hidden;
-    border-radius: 15px;
-    position: absolute;
-    top:60%;
-    left:15%;
-    body {
-  background-color: #d946ef;
-  font-family: "Arial Black", Arial, sans-serif;
-  background-image:
-    linear-gradient(#ffffff 1.5px, transparent 1.5px),
-    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
-    linear-gradient(#a855f7 2px, transparent 2px),
-    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
-    linear-gradient(
-      135deg,
-      #ec4899 0%,
-      #d946ef 20%,
-      #a855f7 40%,
-      #c084fc 60%,
-      #f0abfc 80%,
-      #ec4899 100%
-    );
-
-  background-size:
-    20px 20px,
-    35px 35px,
-    45px 45px,
-    30px 30px,
-    100% 100%;
-
-  background-position:
-    0 0,
-    12px 8px,
-    20px 15px,
-    5px 18px,
-    0 0;
-
-  background-attachment: fixed;
-} 
 }
 
-.pic1 img {
+.photo-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+.random {
+    position: relative;
+    width: 100%;
+    min-height: 1200px;
+}
+
+.pic1 {
+    position: absolute;
+    top: 100px;
+    left: 10%;
+    transform: rotate(-3deg);
 }
 
 .pic2 {
-    width: 72%;
-    height: 75%;
-    overflow: hidden;
-    border-radius: 15px;
     position: absolute;
-    top:160%;
-    left:15%;
-    body {
-  background-color: #d946ef;
-  font-family: "Arial Black", Arial, sans-serif;
-  background-image:
-    linear-gradient(#ffffff 1.5px, transparent 1.5px),
-    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
-    linear-gradient(#a855f7 2px, transparent 2px),
-    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
-    linear-gradient(
-      135deg,
-      #ec4899 0%,
-      #d946ef 20%,
-      #a855f7 40%,
-      #c084fc 60%,
-      #f0abfc 80%,
-      #ec4899 100%
-    );
-
-  background-size:
-    20px 20px,
-    35px 35px,
-    45px 45px,
-    30px 30px,
-    100% 100%;
-
-  background-position:
-    0 0,
-    12px 8px,
-    20px 15px,
-    5px 18px,
-    0 0;
-
-  background-attachment: fixed;
-} 
-}
-
-.pic2 img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+    top: 100px;
+    left: 38%;
+    transform: rotate(2deg);
 }
 
 .pic3 {
-    width: 72%;
-    height: 75%;
-    overflow: hidden;
-    border-radius: 15px;
     position: absolute;
-    top:260%;
-    left:15%;
-   body {
-  background-color: #d946ef;
-  font-family: "Arial Black", Arial, sans-serif;
-  background-image:
-    linear-gradient(#ffffff 1.5px, transparent 1.5px),
-    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
-    linear-gradient(#a855f7 2px, transparent 2px),
-    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
-    linear-gradient(
-      135deg,
-      #ec4899 0%,
-      #d946ef 20%,
-      #a855f7 40%,
-      #c084fc 60%,
-      #f0abfc 80%,
-      #ec4899 100%
-    );
-
-  background-size:
-    20px 20px,
-    35px 35px,
-    45px 45px,
-    30px 30px,
-    100% 100%;
-
-  background-position:
-    0 0,
-    12px 8px,
-    20px 15px,
-    5px 18px,
-    0 0;
-
-  background-attachment: fixed;
-}     
+    top: 100px;
+    left: 66%;
+    transform: rotate(-2deg);
 }
-
-.pic3 img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
 
 .pic4 {
-    width: 72%;
-    height: 75%;
-    overflow: hidden;
-    border-radius: 15px;
     position: absolute;
-    top:360%;
-    left:15%;
-   body {
-  background-color: #d946ef;
-  font-family: "Arial Black", Arial, sans-serif;
-  background-image:
-    linear-gradient(#ffffff 1.5px, transparent 1.5px),
-    linear-gradient(90deg, #ffb8f5 1.5px, transparent 1.5px),
-    linear-gradient(#a855f7 2px, transparent 2px),
-    linear-gradient(90deg, #67e8f9 1.5px, transparent 1.5px),
-    linear-gradient(
-      135deg,
-      #ec4899 0%,
-      #d946ef 20%,
-      #a855f7 40%,
-      #c084fc 60%,
-      #f0abfc 80%,
-      #ec4899 100%
-    );
-
-  background-size:
-    20px 20px,
-    35px 35px,
-    45px 45px,
-    30px 30px,
-    100% 100%;
-
-  background-position:
-    0 0,
-    12px 8px,
-    20px 15px,
-    5px 18px,
-    0 0;
-
-  background-attachment: fixed;
-}     
+    top: 480px;
+    left: 38%;
+    transform: rotate(-1deg);
 }
 
-.pic4 img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+.pic1:hover {
+    transform: rotate(-3deg) scale(1.05) translateY(-5px);
+    box-shadow: 9px 9px 0px #faf4ad;
+    z-index: 10;
+}
+
+.pic2:hover {
+    transform: rotate(2deg) scale(1.05) translateY(-5px);
+    box-shadow: 9px 9px 0px #faf4ad;
+    z-index: 10;
+}
+
+.pic3:hover {
+    transform: rotate(-2deg) scale(1.05) translateY(-5px);
+    box-shadow: 9px 9px 0px #faf4ad;
+    z-index: 10;
+}
+
+.pic4:hover {
+    transform: rotate(-1deg) scale(1.05) translateY(-5px);
+    box-shadow: 9px 9px 0px #faf4ad;
+    z-index: 10;
+}
+
+#cat1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99999;
+    pointer-events: none;
+    white-space: pre;
+    margin: 0;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.1;
+    color: #38142a;
+    -webkit-text-stroke: 2px #f70586;
+}
+
+#cat2 {
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    body {
+        min-height: auto;
+        padding-bottom: 60px;
+    }
+
+    h3 {
+        font-size: 180%;
+        padding: 0 12px;
+    }
+
+    p {
+        margin-top: -8px;
+        padding: 0 12px;
+        font-size: 85%;
+    }
+
+    .random {
+        position: static;
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+        margin-top: 28px;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    .pic1,
+    .pic2,
+    .pic3,
+    .pic4 {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .pic1 {
+        transform: rotate(-2deg);
+    }
+
+    .pic2 {
+        transform: rotate(2deg);
+    }
+
+    .pic3 {
+        transform: rotate(-1.5deg);
+    }
+
+    .pic4 {
+        transform: rotate(1.5deg);
+    }
+
+    .pic1:hover,
+    .pic2:hover,
+    .pic3:hover,
+    .pic4:hover {
+        transform: scale(1.03) translateY(-4px);
+    }
 }
