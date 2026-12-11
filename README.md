@@ -1,9 +1,9 @@
-# Y2k-portfolio-web
+# prt1-web
 
-### This is a breif portfoilo website that I made to list everything about me, it includes my intro and my projects, some random photos and a ascii cat whose tail spreads glitter around ur mouse.
+### This is a breif portfoilo website that I made to list everything about me, it includes my intro and my projects, some random photos and a ascii cat whose tail spreads glitter around ur mouse and shows my timezone and has github api that updates whenever i added a new repo in github, it adds up there
 
 
-### Project-link:https://swyaeta.github.io/Y2k-portfolio-web/
+### Project-link:https://swyaeta.github.io/port1/
 
 
 #### THis has three pages
@@ -13,12 +13,11 @@
 ### 3 - Library page ( random 4 phptos)
 
 ## Some page pics:
-<img width="1770" height="859" alt="Screenshot (2076)" src="https://github.com/user-attachments/assets/fe965e77-316f-4a57-aec4-d919e8f44e8b" />
+<img width="1320" height="733" alt="Screenshot (2142)" src="https://github.com/user-attachments/assets/42c8200e-8bf5-491b-8d1f-04a2688a0e7e" />
 
-<img width="1779" height="842" alt="Screenshot (2077)" src="https://github.com/user-attachments/assets/696cfee2-0370-4ab2-b466-68f0f53a2023" />
+<img width="1340" height="572" alt="Screenshot (2143)" src="https://github.com/user-attachments/assets/e720608a-6a5d-4f0a-abfc-e8fe9dc59978" />
 
-<img width="1920" height="1080" alt="Screenshot (2078)" src="https://github.com/user-attachments/assets/67bd67f5-eea8-4a68-979f-c17f076c1539" />
-
+<img width="1273" height="770" alt="Screenshot (2145)" src="https://github.com/user-attachments/assets/c25a79d6-5176-4383-ba86-cde525cd66e5" />
 
 ## Built With
 - HTML
