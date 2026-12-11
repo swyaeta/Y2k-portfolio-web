@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
 
 * {
@@ -7,150 +8,193 @@
 body {
     margin: 0;
     min-height: 100vh;
-    background-color: #f5f2eb;
+    background-color: #f3f3f0;
     font-family: "Arial Black", Arial, sans-serif;
     background-image:
-        repeating-radial-gradient(
-            circle at 18% 28%,
-            rgba(244, 154, 194, 0.34) 0 8px,
-            #ffb1fb 8px 18px,
-            rgba(255, 177, 251, 0.24) 24px 36px,
-            transparent 36px 54px
+        repeating-linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.04) 0 1px,
+            transparent 1px 28px
         ),
-        repeating-radial-gradient(
-            circle at 76% 64%,
-            rgba(242, 138, 186, 0.30) 0 10px,
-            rgba(247, 165, 231, 0.68) 10px 18px,
-            transparent 28px 48px
-        ),
-        conic-gradient(
-            from 25deg at 45% 42%,
-            rgba(244, 154, 194, 0.22),
-            rgba(245, 242, 235, 0.55),
-            rgba(255, 177, 251, 0.25),
-            rgba(245, 242, 235, 0.60),
-            rgba(244, 154, 194, 0.22)
-        ),
-        linear-gradient(155deg, #f7f3ec 0%, #fce7f3 55%, #f5f2eb 100%);
-    background-size:
-        420px 420px,
-        520px 520px,
-        100% 100%,
-        100% 100%;
-    background-attachment: fixed;
+        repeating-linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.04) 0 1px,
+            transparent 1px 28px
+        );
     overflow-x: hidden;
+    padding: 24px 16px 64px;
+}
+
+.mininav {
+    width: min(1040px, 100%);
+    margin: 0 auto 12px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.navpill {
+    display: inline-block;
+    background: white;
+    color: #111;
+    text-decoration: none;
+    font-family: 'Audiowide', sans-serif;
+    font-size: 14px;
+    padding: 10px 18px;
+    border: 3px solid black;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 4px 4px 0 black;
+    transition: transform 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.navpill:hover {
+    background: #111;
+    color: white;
+    transform: translate(-2px, -2px);
 }
 
 h3 {
-    font-size: clamp(2rem, 3.5vw, 3.4rem);
+    font-size: clamp(2rem, 3.8vw, 3.3rem);
     font-family: 'Monoton', cursive;
-    color: #f8ee83;
-    text-shadow: 2px 2px 0px #ffffff, 4px 4px 0px #5c0a38;
-    margin: 28px 12px 18px;
+    color: #111;
+    margin: 16px 12px 10px;
     text-align: center;
     font-weight: normal;
 }
 
 p {
-    color: #0a0202;
-    margin: 0 auto 20px;
+    color: #222;
+    margin: 0 auto 32px;
     padding: 0 16px;
     max-width: 90%;
     text-align: center;
     font-family: 'Monoton', cursive;
-    font-size: clamp(0.85rem, 1.1vw, 1.05rem);
+    font-size: clamp(0.9rem, 1.15vw, 1.05rem);
     line-height: 1.6;
 }
 
 h4 {
-    font-size: clamp(1rem, 1.3vw, 1.25rem);
+    font-size: 1.15rem;
     font-family: cursive;
-    color: #5c0a38;
+    color: #111;
     text-align: center;
     margin: 10px 0 0;
 }
 
+.random {
+    width: min(1060px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 300px));
+    justify-content: center;
+    gap: 34px 42px;
+}
+
 .polaroid {
-    background: #ffffff;
-    border: 3px solid #faf4ad;
-    box-shadow: 6px 6px 0px #f8ee83;
-    padding: 12px 12px 15px;
-    width: 260px;
+    background: #fff;
+    border: 3px solid black;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 6px 6px 0 black;
+    padding: 14px 14px 16px;
+    width: 100%;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     cursor: pointer;
 }
 
-.photo-box {
+.pic1 {
+    transform: rotate(-2deg);
+}
+
+.pic2 {
+    transform: rotate(1.6deg);
+}
+
+.pic3 {
+    transform: rotate(-1.4deg);
+}
+
+.pic4 {
+    transform: rotate(1.4deg);
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.03) translateY(-4px);
+    box-shadow: 9px 9px 0 black;
+}
+
+.photobox {
     width: 100%;
-    aspect-ratio: 1.18 / 1;
-    border: 2px solid #1a0933;
+    aspect-ratio: 1.15 / 1;
+    border: 2px solid black;
     overflow: hidden;
 }
 
-.photo-box img {
+.photobox img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
+    filter: grayscale(100%) contrast(1.05);
+    transition: filter 0.35s ease;
 }
 
-.random {
-    position: relative;
-    width: 100%;
-    min-height: 1200px;
+.polaroid:hover .photobox img {
+    filter: grayscale(0%) contrast(1);
 }
 
-/* Desktop photo arrangement */
-.pic1 {
-    position: absolute;
-    top: 100px;
-    left: 10%;
-    transform: rotate(-3deg);
+.light {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    background: rgba(0, 0, 0, 0.82);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
 }
 
-.pic2 {
-    position: absolute;
-    top: 100px;
-    left: 38%;
-    transform: rotate(2deg);
+.light.open {
+    display: flex;
 }
 
-.pic3 {
-    position: absolute;
-    top: 100px;
-    left: 66%;
-    transform: rotate(-2deg);
+.lightcard {
+    background: white;
+    border: 3px solid black;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 7px 7px 0 black;
+    padding: 16px;
+    width: fit-content;
+    max-width: min(680px, 92vw);
+    max-height: 90vh;
 }
 
-.pic4 {
-    position: absolute;
-    top: 480px;
-    left: 38%;
-    transform: rotate(-1deg);
+.lightcard img {
+    max-height: 72vh;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border: 2px solid black;
+    display: block;
 }
 
-.pic1:hover {
-    transform: rotate(-3deg) scale(1.05) translateY(-5px);
-    box-shadow: 9px 9px 0px #faf4ad;
-    z-index: 10;
+.lightcap {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: cursive;
+    font-size: 16px;
 }
 
-.pic2:hover {
-    transform: rotate(2deg) scale(1.05) translateY(-5px);
-    box-shadow: 9px 9px 0px #faf4ad;
-    z-index: 10;
-}
-
-.pic3:hover {
-    transform: rotate(-2deg) scale(1.05) translateY(-5px);
-    box-shadow: 9px 9px 0px #faf4ad;
-    z-index: 10;
-}
-
-.pic4:hover {
-    transform: rotate(-1deg) scale(1.05) translateY(-5px);
-    box-shadow: 9px 9px 0px #faf4ad;
-    z-index: 10;
+.lightcap button {
+    background: #111;
+    color: white;
+    border: 2px solid black;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    padding: 4px 14px;
+    font-family: cursive;
+    cursor: pointer;
 }
 
 #cat1 {
@@ -158,7 +202,8 @@ h4 {
     top: 0;
     left: 0;
     z-index: 99999;
-    pointer-events: none;
+    pointer-events: auto;
+    cursor: pointer;
     white-space: pre;
     margin: 0;
     font-family: "Courier New", monospace;
@@ -167,119 +212,47 @@ h4 {
     line-height: 1.1;
     color: #38142a;
     -webkit-text-stroke: 2px #f70586;
+    user-select: none;
 }
 
 #cat2 {
     margin: 0;
 }
 
-/* Larger desktop screens */
-@media (min-width: 1200px) {
-    .polaroid {
-        width: 290px;
-        padding: 14px 14px 18px;
-    }
-
-    .random {
-        min-height: 1320px;
-    }
-
-    .pic1 { left: 10%; }
-    .pic2 { left: 39%; }
-    .pic3 { left: 68%; }
-    .pic4 {
-        top: 520px;
-        left: 39%;
-    }
+#cat-meow {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    color: #111;
+    -webkit-text-stroke: 0;
+    border: 2px solid black;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    padding: 2px 9px;
+    font-family: cursive;
+    font-size: 13px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
 }
 
-/* Extra-wide screens */
-@media (min-width: 1600px) {
-    .polaroid {
-        width: 320px;
-        padding: 16px 16px 20px;
-    }
-
-    .random {
-        min-height: 1450px;
-    }
-
-    .pic4 {
-        top: 560px;
-    }
+#cat-meow.show {
+    opacity: 1;
 }
 
-/* Tablet and mobile: stack the photos */
-@media (max-width: 900px) {
-    body {
-        min-height: 100vh;
-        padding-bottom: 60px;
-    }
-
-    h3 {
-        font-size: clamp(1.8rem, 6vw, 2.5rem);
-        padding: 0 12px;
-    }
-
-    p {
-        margin: 0 auto 18px;
-        padding: 0 14px;
-        font-size: 0.9rem;
-    }
-
+@media (max-width: 680px) {
     .random {
-        position: static;
-        min-height: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 28px;
-        margin-top: 28px;
-        padding: 0 16px 40px;
+        grid-template-columns: minmax(0, 300px);
+        gap: 26px;
     }
 
-    .pic1,
-    .pic2,
-    .pic3,
-    .pic4 {
-        position: relative;
-        top: auto;
-        left: auto;
-        width: min(100%, 300px);
+    .mininav {
+        justify-content: center;
     }
 
-    .pic1 { transform: rotate(-2deg); }
-    .pic2 { transform: rotate(2deg); }
-    .pic3 { transform: rotate(-1.5deg); }
-    .pic4 { transform: rotate(1.5deg); }
-
-    .pic1:hover,
-    .pic2:hover,
-    .pic3:hover,
-    .pic4:hover {
-        transform: scale(1.03) translateY(-4px);
-    }
-}
-
-@media (max-width: 600px) {
-    h3 {
-        font-size: 1.8rem;
-        margin-top: 20px;
-    }
-
-    p {
-        font-size: 0.8rem;
-    }
-
-    .polaroid {
-        width: min(100%, 270px);
-    }
-
-    .photo-box {
-        aspect-ratio: 1.18 / 1;
-    }
-
-    h4 {
-        font-size: 1rem;
+    .light {
+        padding: 12px;
     }
 }

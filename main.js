@@ -254,3 +254,28 @@ async function getProjects() {
 }
 
 getProjects();
+
+const lb = document.getElementById("lightbox");
+const img = document.getElementById("lbimg");
+const year = document.getElementById("lbyear");
+const close = document.getElementById("lbclose");
+
+document.querySelectorAll(".polaroid").forEach(function(card) {
+    card.addEventListener("click", function() {
+        img.src = card.querySelector("img").src;
+        year.textContent = card.querySelector("h4").textContent;
+        lb.classList.add("open");
+    });
+});
+
+if (close && lb) {
+    close.addEventListener("click", function() {
+        lb.classList.remove("open");
+    });
+
+    lb.addEventListener("click", function(e) {
+        if (e.target === lb) {
+            lb.classList.remove("open");
+        }
+    });
+}

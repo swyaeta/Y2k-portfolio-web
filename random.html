@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,46 +10,66 @@
 </head>
 
 <body>
+
+    <div class="mininav">
+        <a href="index.html" class="navpill">← home</a>
+        <a href="learn.html" class="navpill">about &amp; projects →</a>
+    </div>
+
     <h3>Random....clicks</h3>
     <p>Will keep getting Added....</p>
 
     <div class="random">
+
         <div class="polaroid pic1">
-            <div class="photo-box">
-                <img src="assets/pic4.png">
+            <div class="photobox">
+                <img src="assets/pic4.png" alt="2026">
             </div>
             <h4>2026</h4>
         </div>
 
         <div class="polaroid pic2">
-            <div class="photo-box">
-                <img src="assets/pic1.png">
+            <div class="photobox">
+                <img src="assets/pic1.png" alt="2025">
             </div>
             <h4>2025</h4>
         </div>
 
         <div class="polaroid pic3">
-            <div class="photo-box">
-                <img src="assets/pic2.png">
+            <div class="photobox">
+                <img src="assets/pic2.png" alt="2023">
             </div>
             <h4>2023</h4>
         </div>
 
         <div class="polaroid pic4">
-            <div class="photo-box">
-                <img src="assets/pic3.png">
+            <div class="photobox">
+                <img src="assets/pic3.png" alt="2020">
             </div>
             <h4>2020</h4>
         </div>
+
     </div>
 
-    <div id="cat1">
-<pre id="cat2"> /\_/\
+    <div class="light" id="lightbox">
+        <div class="lightcard">
+            <img id="lbimg" src="" alt="">
+            <div class="lightcap">
+                <span id="lbyear">2026</span>
+                <button type="button" id="lbclose">close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cat1" title="touch me">
+        <span id="cat-meow">meow!</span>
+        <pre id="cat2"> /\_/\
 ( o.o )
  /|   |\
   /   \</pre>
     </div>
 
     <script src="main.js"></script>
+
 </body>
 </html>

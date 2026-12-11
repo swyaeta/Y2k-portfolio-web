@@ -25,7 +25,7 @@ function updateClock() {
     } else if (hour < 18) {
         check.textContent = ":No, I'm prolly at school or practice!";
     } else {
-        check.textContent = ":yes prolly! ♡";
+        check.textContent = ":yes, I'm home! ";
     }
 }
 
