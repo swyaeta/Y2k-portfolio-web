@@ -104,6 +104,16 @@ const smileBtn = document.getElementById("smile-btn");
 const hypo = document.getElementById("hypo");
 const loading = document.getElementById("loading-txt");
 
+const songs = [
+    "assets/soft.mp3",
+    "assets/chill.mp3",
+    "assets/loud.mp3"
+];
+
+let number = 0;
+let music = new Audio(songs[number]);
+music.loop = true;
+
 function spin() {
     if (!hypo) return;
 
@@ -111,6 +121,15 @@ function spin() {
 
     if (loading) {
         loading.textContent = spinning ? "Smiling..:D" : "Loading......";
+    }
+
+    if (spinning) {
+        music.src = songs[number];
+        music.play().catch(function() {});
+        number = (number + 1) % songs.length;
+    } else {
+        music.pause();
+        music.currentTime = 0;
     }
 }
 
@@ -124,7 +143,7 @@ const sayings = [
     "Have you checked out my latest project?"
 ];
 
-let number = 0;
+let sayingNumber = 0;
 
 async function getSaying() {
     const message = document.getElementById("message");
@@ -139,8 +158,8 @@ async function getSaying() {
         message.textContent = await response.text();
 
     } catch (error) {
-        message.textContent = sayings[number];
-        number = (number + 1) % sayings.length;
+        message.textContent = sayings[sayingNumber];
+        sayingNumber = (sayingNumber + 1) % sayings.length;
     }
 }
 
@@ -262,6 +281,8 @@ const close = document.getElementById("lbclose");
 
 document.querySelectorAll(".polaroid").forEach(function(card) {
     card.addEventListener("click", function() {
+        if (!lb || !img || !year) return;
+
         img.src = card.querySelector("img").src;
         year.textContent = card.querySelector("h4").textContent;
         lb.classList.add("open");
