@@ -84,7 +84,7 @@ body {
     justify-content: space-between;
     padding: 28px 0 18px;
     border-right: 2px solid black;
-    background: #ecece8;
+    background: #eec4cd;
 }
 
 .sbars {
@@ -187,7 +187,7 @@ h2 {
 }
 
 .box8 {
-    background-color: #e4e4df;
+    background-color:#eec4cd;
     border: 3px solid black;
     border-bottom: none;
     border-radius: 255px 15px 0 0 / 15px 40px 0 0;
@@ -248,7 +248,7 @@ h2 {
 
 .box6 {
     width: 100%;
-    background-color: #e4e4df;
+    background-color:#eec4cd;
     border-bottom: 3px solid black;
     color: black;
     font-size: 17px;
@@ -348,15 +348,15 @@ h4 {
 .portal-box:hover {
     transform: translate(-3px, -3px);
     box-shadow: 9px 9px 0 black;
-    background: #f4f4f0;
+    background: whitesmoke
 }
 
 .top1,
 .top2 {
     width: 100%;
     height: 28px;
-    background-color: #dcdcd6;
-    border-bottom: 3px solid black;
+    background-color:  #eec4cd;
+    border-bottom: 3px solid rgb(0, 0, 0);
 }
 
 .portal-box span {

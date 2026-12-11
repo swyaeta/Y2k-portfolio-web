@@ -85,7 +85,7 @@ body {
 
 .navpill {
     display: inline-block;
-    background: white;
+    background: #eec4cd;
     color: #111;
     text-decoration: none;
     font-family: 'Audiowide', sans-serif;
@@ -118,7 +118,7 @@ body {
 .top {
     height: 24px;
     width: 100%;
-    background-color: #dcdcd6;
+    background-color: #eec4cd;
     border-bottom: 3px solid black;
 }
 
@@ -231,7 +231,7 @@ h3 {
 .top1 {
     height: 18px;
     width: 100%;
-    background-color: #e4e4df;
+    background-color:#eec4cd;
     border-bottom: 2px solid black;
 }
 
@@ -382,7 +382,7 @@ h3 {
     padding: 10px 14px;
     border: 2.5px solid black;
     border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
-    background: #f3f3f0;
+    background:  #eec4cd;
     color: #111;
     font-family: "Arial Black", Arial, sans-serif;
     font-size: 18px;

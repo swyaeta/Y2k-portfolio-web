@@ -6,7 +6,7 @@ async function updateCounter() {
 
     try {
         const response = await fetch(
-            "https://abacus.jasoncameron.dev/hit/myportfolio/visitors2"
+            "https://abacus.jasoncameron.dev/hit/myportfolio/visitors3" // everytime i increase the number it starts from the start//
         );
         if (!response.ok) {
             throw new Error("Counter error");

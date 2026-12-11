@@ -100,7 +100,7 @@ if (cat && catText) {
     }, 60);
 }
 
-// this is for my hyno is spin and give music//
+// this is for my hyno to spin and had music when pressed//
 const hypoBox = document.getElementById("hypo-box");
 const smileBtn = document.getElementById("smile-btn");
 const hypo = document.getElementById("hypo");

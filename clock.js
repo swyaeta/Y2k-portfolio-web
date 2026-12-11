@@ -3,7 +3,7 @@ console.log("Clock JS is running!");
 
 const clock = document.getElementById("clock");
 const check = document.getElementById("check");
-const timezone = "Asia/Kathmandu";
+const timezone = "Asia/Kathmandu"; //shows my timezone//
 
 function updateClock() {
     if (!clock || !check) return;
