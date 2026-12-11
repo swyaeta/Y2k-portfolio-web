@@ -67,7 +67,7 @@ setInterval(() => {
 
 
 async function getSaying() {
-    const response = await fetch("http://127.0.0.1:5000/sayings");
+    const response = await fetch("https://port1-1-kmbb.onrender.com/sayings");
     const message = await response.text();
 
     document.getElementById("message").textContent = message;
