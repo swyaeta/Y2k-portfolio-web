@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,119 +10,203 @@
 </head>
 
 <body>
-    <div class="sayings">
-     <p id="message">Checking out my projects?</p>
-     <button onclick="getSaying()">click</button>
-    </div>
 
+    <div class="pagewrap">
 
-    <div class="learn">
-        <div class="top"></div>
-        <h5>All..About..Me</h5>
+        <div class="topbar">
 
-        <p>.I'm a sixteen year old, highschool senior from Nepal who likes building games and visual novels and software projects and loves seeing it come alive at the screen and I'm currently studying PCMCS aiming to a engineer in the future</p>
-        <p>
-            .I love turning random ideas into actual projects.
-        </p>
-
-        <h6>Fun..facts</h6>
-        <p>.I'm a certified Taekwondo junior instructor with 6 months of internship experience</p>
-        <p>.I spend time my coding for different YSWS and the highest I have done in a day is 13hrs</p>
-        <p>.I'm also learning chess so I spend alot of time on chess.com</p>
-        <p>.I also spend my reading books and watching movies </p>
-        <p>.I like sleeping alot, I sleep 12hrs+ on weekends</p>
-    </div>
-
-    <div class="learn2">
-        <div class="top"></div>
-        <h6>My..Top..Projects</h6>
-
-        <div class="projects-track">
-            <div class="pro1">
-                <div class="top1"></div>
-                <h3>Keepsy</h3>
-                <div class="image-switch">
-                    <img class="bw" src="assets/keepsy1.png" alt="Keepsy">
-                    <img class="color" src="assets/keepsy2.png" alt="">
-                </div>
-                <div class="p1">
-                    This a online diary/memory dump website made with html,css and js. It uses firestore to store the data and you can log in even after several years and katch your memories with bg music.
-                </div>
-                <div class="try1">
-                    <a href="https://keepsy-one.vercel.app" target="_blank">Try</a>
-                </div>
+            <div class="sayings">
+                <p id="message">Checking out my projects?</p>
+                <button type="button" onclick="getSaying()">click</button>
             </div>
 
-            <div class="pro2">
-                <div class="top1"></div>
-                <h3>Pulse Nepal</h3>
-                <div class="image-switch">
-                    <img class="bw" src="assets/pulsenepal1.png" alt="Pulse Nepal">
-                    <img class="color" src="assets/pulsenepal2.png" alt="">
-                </div>
-                <div class="p2">
-                    During the tragic Nepal flood, I made a web-based national weather monitoring system that show the temperature,rainfall situation and flood reports of all the 77 district using weather api which helps my local fellas and tourists to get proper update.
-                </div>
-                <div class="try2">
-                    <a href="https://pulsenepal.vercel.app/" target="_blank">Try</a>
-                </div>
+            <div class="mininav">
+                <a href="index.html" class="navpill">← home</a>
+                <a href="random.html" class="navpill">clicks →</a>
             </div>
 
-            <div class="pro3">
-                <div class="top1"></div>
-                <h3>Snow-Run</h3>
-                <div class="image-switch">
-                    <img class="bw" src="assets/snowrun1.png" alt="SnowRun">
-                    <img class="color" src="assets/snowrun2.png" alt="">
-                </div>
-                <div class="p3">
-                    This a simple game built with HTML, CSS, and JS where there are 3 different levels and there's also a Yeti chasing after you and you run through forests while different obstacles block ur way.
-                </div>
-                <div class="try3">
-                    <a href="https://2d-snowrun.vercel.app/" target="_blank">Try</a>
-                </div>
-            </div>
-
-            <div class="pro4">
-                <div class="top1"></div>
-                <h3>Puffy notes</h3>
-                <div class="image-switch">
-                    <img class="bw" src="assets/note1.png" alt="Puffy Notes">
-                    <img class="color" src="assets/note2.png" alt="">
-                </div>
-                <div class="p4">
-                    This is a powerpuff girls themed sticky note app that you can use to write down notes and stuff when ur studying.
-                </div>
-                <div class="try4">
-                    <a href="https://github.com/swyaeta/Puffer-sticks/releases" target="_blank">Try</a>
-                </div>
-            </div>
-
-            <div class="pro5">
-                <div class="top1"></div>
-                <h3>Vstrings</h3>
-                <div class="image-switch">
-                    <img class="bw" src="assets/v1.png" alt="Vstrings">
-                    <img class="color" src="assets/v2.png" alt="">
-                </div>
-                <div class="p5">
-                    This is a web-based guitars that works with web audio API. There are two guitar that u can play for freeeee.
-                </div>
-                <div class="try5">
-                    <a href="https://swyaeta.github.io/Vstrings/" target="_blank">Try</a>
-                </div>
-            </div>
         </div>
+
+        <div class="learn">
+            <div class="top"></div>
+            <h5>All..About..Me</h5>
+
+            <p>.I'm a sixteen year old, highschool senior from Nepal who likes building games and visual novels and software projects and loves seeing it come alive at the screen and I'm currently studying PCMCS aiming to be an engineer in the future</p>
+
+            <p>.I love turning random ideas into actual projects.</p>
+
+            <h6>Fun..facts</h6>
+
+            <p>.I'm a certified Taekwondo junior instructor with 6 months of internship experience</p>
+            <p>.I spend time coding for different YSWS and the highest I have done in a day is 13hrs</p>
+            <p>.I'm also learning chess so I spend alot of time on chess.com</p>
+            <p>.I also spend my time reading books and watching movies</p>
+            <p>.I like sleeping alot, I sleep 12hrs+ on weekends</p>
+        </div>
+
+        <div class="learn2">
+
+            <div class="top"></div>
+            <h6>My..Top..Projects</h6>
+            <p class="auto-note">(auto-updates whenever i add new github repos)</p>
+
+            <div class="topprojects">
+
+                <div class="pro1">
+                    <div class="top1"></div>
+                    <h3>Keepsy</h3>
+
+                    <div class="image-switch">
+                        <img class="bw" src="assets/keepsy1.png" alt="Keepsy">
+                        <img class="color" src="assets/keepsy2.png" alt="">
+                    </div>
+
+                    <div class="p1">
+                        This a online diary/memory dump website made with html,css and js. It uses firestore to store the data and you can log in even after several years and katch your memories with bg music.
+                    </div>
+
+                    <div class="try1">
+                        <a href="https://keepsy-one.vercel.app" target="_blank" rel="noopener noreferrer">Try</a>
+                    </div>
+                </div>
+
+                <div class="pro2">
+                    <div class="top1"></div>
+                    <h3>Pulse Nepal</h3>
+
+                    <div class="image-switch">
+                        <img class="bw" src="assets/pulsenepal1.png" alt="Pulse Nepal">
+                        <img class="color" src="assets/pulsenepal2.png" alt="">
+                    </div>
+
+                    <div class="p2">
+                        During the tragic Nepal flood, I made a web-based national weather monitoring system that show the temperature,rainfall situation and flood reports of all the 77 district using weather api which helps my local fellas and tourists to get proper update.
+                    </div>
+
+                    <div class="try2">
+                        <a href="https://pulsenepal.vercel.app/" target="_blank" rel="noopener noreferrer">Try</a>
+                    </div>
+                </div>
+
+                <div class="pro3">
+                    <div class="top1"></div>
+                    <h3>Snow-Run</h3>
+
+                    <div class="image-switch">
+                        <img class="bw" src="assets/snowrun1.png" alt="SnowRun">
+                        <img class="color" src="assets/snowrun2.png" alt="">
+                    </div>
+
+                    <div class="p3">
+                        This a simple game built with HTML, CSS, and JS where there are 3 different levels and there's also a Yeti chasing after you and you run through forests while different obstacles block ur way.
+                    </div>
+
+                    <div class="try3">
+                        <a href="https://2d-snowrun.vercel.app/" target="_blank" rel="noopener noreferrer">Try</a>
+                    </div>
+                </div>
+
+                <div class="pro4">
+                    <div class="top1"></div>
+                    <h3>Puffy notes</h3>
+
+                    <div class="image-switch">
+                        <img class="bw" src="assets/note1.png" alt="Puffy Notes">
+                        <img class="color" src="assets/note2.png" alt="">
+                    </div>
+
+                    <div class="p4">
+                        This is a powerpuff girls themed sticky note app that you can use to write down notes and stuff when ur studying.
+                    </div>
+
+                    <div class="try4">
+                        <a href="https://github.com/swyaeta/Puffer-sticks/releases" target="_blank" rel="noopener noreferrer">Try</a>
+                    </div>
+                </div>
+
+                <div class="pro5">
+                    <div class="top1"></div>
+                    <h3>Vstrings</h3>
+
+                    <div class="image-switch">
+                        <img class="bw" src="assets/v1.png" alt="Vstrings">
+                        <img class="color" src="assets/v2.png" alt="">
+                    </div>
+
+                    <div class="p5">
+                        This is a web-based guitars that works with web audio API. There are two guitar that u can play for freeeee.
+                    </div>
+
+                    <div class="try5">
+                        <a href="https://swyaeta.github.io/Vstrings/" target="_blank" rel="noopener noreferrer">Try</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="githubprojects" id="projects">
+                <h6>More..Projects..from..GitHub</h6>
+                <div class="projects-track"></div>
+            </div>
+
+        </div>
+
+        <div class="contact">
+
+            <div class="top"></div>
+            <h6>Say..Hi</h6>
+
+            <div class="contactlayout">
+
+                <div class="reachbox">
+                    <p class="reachq">Is it a good time to reach out?</p>
+                    <p id="check"></p>
+
+                    <div class="clock">
+                        <span id="clock"></span>
+                    </div>
+                </div>
+
+                <div class="linksdock">
+
+                    <div class="main2">
+                        <a href="https://github.com/swyaeta" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+
+                    <div class="main3">
+                        <a href="https://instagram.com/swyaeta" target="_blank" rel="noopener noreferrer">Insta</a>
+                    </div>
+
+                    <div class="main4">
+                        <a href="https://sweetbird.itch.io/" target="_blank" rel="noopener noreferrer">Play..my..games</a>
+                    </div>
+
+                    <div class="main6">
+                        <a href="https://app.slack.com/client/E09V59WQY1E/D_U0ANSBEJBC7" target="_blank" rel="noopener noreferrer">Slack</a>
+                    </div>
+
+                    <div class="main7">
+                        <a href="https://www.linkedin.com/in/sweta-bhandari-78b416413/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div id="cat1">
-<pre id="cat2"> /\_/\
+    <div id="cat1" title="touch me">
+        <span id="cat-meow">meow!</span>
+        <pre id="cat2"> /\_/\
 ( o.o )
  /|   |\
   /   \</pre>
     </div>
 
     <script src="main.js"></script>
-</body>
+    <script src="clock.js"></script>
 
+</body>
 </html>
