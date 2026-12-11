@@ -1,4 +1,4 @@
-# prt1-web
+# port1-web
 
 ### This is a breif portfoilo website that I made to list everything about me, it includes my intro and my projects, some random photos and a ascii cat whose tail spreads glitter around ur mouse and shows my timezone and has github api that updates whenever i added a new repo in github, it adds up there
 
