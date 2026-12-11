@@ -11,6 +11,7 @@ let step = 0;
 let right = true;
 let timer;
 
+// all this jus for my ascii cat//
 document.addEventListener("mousemove", function(e) {
     mouse1 = e.clientX;
     mouse2 = e.clientY;
@@ -99,6 +100,7 @@ if (cat && catText) {
     }, 60);
 }
 
+// this is for my hyno is spin and give music//
 const hypoBox = document.getElementById("hypo-box");
 const smileBtn = document.getElementById("smile-btn");
 const hypo = document.getElementById("hypo");
@@ -110,8 +112,9 @@ const songs = [
     "assets/loud.mp3"
 ];
 
+
 let number = 0;
-let music = new Audio(songs[number]);
+let music = new Audio();
 music.loop = true;
 
 function spin() {
@@ -125,8 +128,14 @@ function spin() {
 
     if (spinning) {
         music.src = songs[number];
-        music.play().catch(function() {});
+        music.load();
+
+        music.play().catch(function(error) {
+            console.log("Music error:", error);
+        });
+
         number = (number + 1) % songs.length;
+
     } else {
         music.pause();
         music.currentTime = 0;
@@ -136,6 +145,7 @@ function spin() {
 if (hypoBox) hypoBox.addEventListener("click", spin);
 if (smileBtn) smileBtn.addEventListener("click", spin);
 
+// this is the python i added, that runs on render, it take a while as im on a freee plan//
 const sayings = [
     "Checking out my projects?",
     "What would you do if Claude was free?",
@@ -184,6 +194,7 @@ async function getProjects() {
         "vstrings"
     ];
 
+    // first time working with apis :(, dm if u find bugs//
     let repos = [];
 
     try {
@@ -216,7 +227,7 @@ async function getProjects() {
         }
 
     } catch (error) {
-        console.log("GitHub projects could not load:", error);
+        console.log("GitHub projects could not load:(", error);
         return;
     }
 
@@ -238,7 +249,7 @@ async function getProjects() {
         const language = repo.language ? " [" + repo.language + "]" : "";
 
         desc.textContent =
-            (repo.description || "Built by swyaeta — check out the repo on GitHub.") +
+            (repo.description || "A small idea from my mind :P.") +
             language;
 
         const box = document.createElement("div");
