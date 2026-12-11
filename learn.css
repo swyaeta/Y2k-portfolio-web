@@ -46,7 +46,7 @@ body {
     width: 75%;
     max-width: 1100px;
     background-color: #faf9e2;
-    margin: 24px auto;
+    margin: 180px auto;
     padding-bottom: 28px;
 }
 
@@ -258,4 +258,30 @@ a {
         flex: 0 0 240px;
         width: 240px;
     }
+}
+
+.sayings {
+    width: 20%;
+    padding: 12px;
+    background-color: white;
+    position: absolute;
+    top: 1%;
+    left: 5%;
+    border: 5px solid rgb(255, 245, 152);
+    text-align: center;
+}
+
+#message {
+    color: rgb(245, 110, 133);
+    font-family: cursive;
+    font-size: 14px;
+}
+
+.sayings button{
+    background-color: rgb(244, 150, 202);
+    color: white;
+    border: 2px solid pink;
+    padding: 7px 15px;
+    cursor: pointer;
+    font-family: cursive;
 }

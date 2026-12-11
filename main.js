@@ -64,3 +64,11 @@ setInterval(() => {
   cat.style.left = catX + "px";
   cat.style.top = catY + "px";
 }, 60);
+
+
+async function getSaying() {
+    const response = await fetch("http://127.0.0.1:5000/sayings");
+    const message = await response.text();
+
+    document.getElementById("message").textContent = message;
+}
