@@ -1,78 +1,256 @@
+
 const cat = document.getElementById("cat1");
-const catWalk = document.getElementById("cat2");
+const catText = document.getElementById("cat2");
+const meow = document.getElementById("cat-meow");
 
-let catX = 200, catY = 200;
-let mouseX = 200, mouseY = 200;
+let cat1 = 200;
+let cat2 = 200;
+let mouse1 = 200;
+let mouse2 = 200;
 let step = 0;
-let faceRight = true;
+let right = true;
+let timer;
 
-document.addEventListener("mousemove", (e) => {
-  mouseX = e.clientX;
-  mouseY = e.clientY;
+document.addEventListener("mousemove", function(e) {
+    mouse1 = e.clientX;
+    mouse2 = e.clientY;
 });
 
 function sparkle() {
-  const s = document.createElement("span");
-  s.textContent = ["*", "+", "."][Math.floor(Math.random() * 3)];
-  s.style.position = "fixed";
-  s.style.left = (faceRight ? catX - 5 : catX + 140) + "px"; // her rump
-  s.style.top = catY + 40 + Math.random() * 20 + "px";
-  s.style.color = ["hotpink", "gold", "deepskyblue"][Math.floor(Math.random() * 3)];
-  s.style.fontSize = "18px";
-  s.style.fontWeight = "bold";
-  s.style.pointerEvents = "none";
-  s.style.zIndex = 99998;
-  document.body.appendChild(s);
-  setTimeout(() => s.remove(), 700);
+    const star = document.createElement("span");
+    const symbols = ["*", "+", "."];
+    const colors = ["hotpink", "gold", "deepskyblue"];
+
+    star.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    star.style.position = "fixed";
+    star.style.left = (right ? cat1 - 5 : cat1 + 140) + "px";
+    star.style.top = cat2 + 40 + Math.random() * 20 + "px";
+    star.style.color = colors[Math.floor(Math.random() * colors.length)];
+    star.style.fontSize = "18px";
+    star.style.fontWeight = "bold";
+    star.style.pointerEvents = "none";
+    star.style.zIndex = "99998";
+
+    document.body.appendChild(star);
+
+    setTimeout(function() {
+        star.remove();
+    }, 700);
 }
 
-setInterval(() => {
-  const dx = mouseX - catX;
-  const dy = mouseY - catY;
-  const dist = Math.hypot(dx, dy);
-  const moving = dist > 80;
+function meowCat() {
+    if (!meow) return;
 
-  if (moving) {
-    catX += (dx / dist) * 3;
-    catY += (dy / dist) * 3;
-    step = 1 - step;
-    if (Math.abs(dx) > 5) faceRight = dx > 0;
-    sparkle();
-  }
+    meow.textContent = "meow!";
+    meow.classList.add("show");
 
-  const eyes = moving ? "o.o" : "^.^";
-  const legs = moving && step ? "\\|    |/" : "/|    |\\";
+    clearTimeout(timer);
 
-  if (faceRight) {
-    // head on the right, body + tail on the left
-    catWalk.textContent =
-      "      /\\_/\\\n" +
-      "~~~~~( " + eyes + " )\n" +
-      "      > u <\n" +
-      " (         )\n" +
-      "  " + legs;
-  } else {
-    // head on the left, body + tail on the right
-    catWalk.textContent =
-      " /\\_/\\\n" +
-      "( " + eyes + " )~~~~~\n" +
-      " > u <\n" +
-      "(         )\n" +
-      " " + legs;
-  }
+    timer = setTimeout(function() {
+        meow.classList.remove("show");
+    }, 1200);
+}
 
-  cat.style.left = catX + "px";
-  cat.style.top = catY + "px";
-}, 60);
+if (cat) {
+    cat.addEventListener("click", meowCat);
+    cat.addEventListener("touchstart", meowCat, { passive: true });
+}
 
+if (cat && catText) {
+    setInterval(function() {
+        const x = mouse1 - cat1;
+        const y = mouse2 - cat2;
+        const distance = Math.hypot(x, y);
+        const moving = distance > 80;
 
-async function getSaying() {
-    try {
-        const response = await fetch("https://port1-1-kmbb.onrender.com/sayings");
-        const message = await response.text();
-        document.getElementById("message").textContent = message;
-    } catch (error) {
-        console.log(error);
-        document.getElementById("message").textContent = "Oops! Something went wrong.";
+        if (moving) {
+            cat1 += (x / distance) * 3;
+            cat2 += (y / distance) * 3;
+            step = 1 - step;
+
+            if (Math.abs(x) > 5) {
+                right = x > 0;
+            }
+
+            sparkle();
+        }
+
+        const eyes = moving ? "o.o" : "^.^";
+        const legs = moving && step ? "\\|    |/" : "/|    |\\";
+
+        if (right) {
+            catText.textContent =
+                "      /\\_/\\\n" +
+                "~~~~~( " + eyes + " )\n" +
+                "      > u <\n" +
+                " (         )\n" +
+                "  " + legs;
+        } else {
+            catText.textContent =
+                " /\\_/\\\n" +
+                "( " + eyes + " )~~~~~\n" +
+                " > u <\n" +
+                "(         )\n" +
+                " " + legs;
+        }
+
+        cat.style.left = cat1 + "px";
+        cat.style.top = cat2 + "px";
+    }, 60);
+}
+
+const hypoBox = document.getElementById("hypo-box");
+const smileBtn = document.getElementById("smile-btn");
+const hypo = document.getElementById("hypo");
+const loading = document.getElementById("loading-txt");
+
+function spin() {
+    if (!hypo) return;
+
+    const spinning = hypo.classList.toggle("spin");
+
+    if (loading) {
+        loading.textContent = spinning ? "Smiling..:D" : "Loading......";
     }
 }
+
+if (hypoBox) hypoBox.addEventListener("click", spin);
+if (smileBtn) smileBtn.addEventListener("click", spin);
+
+const sayings = [
+    "Checking out my projects?",
+    "What would you do if Claude was free?",
+    "Where do your projects bug you the most?",
+    "Have you checked out my latest project?"
+];
+
+let number = 0;
+
+async function getSaying() {
+    const message = document.getElementById("message");
+
+    if (!message) return;
+
+    try {
+        const response = await fetch("https://port1-1-kmbb.onrender.com/sayings");
+
+        if (!response.ok) throw new Error("Error");
+
+        message.textContent = await response.text();
+
+    } catch (error) {
+        message.textContent = sayings[number];
+        number = (number + 1) % sayings.length;
+    }
+}
+
+getSaying();
+
+async function getProjects() {
+    const track = document.querySelector(".projects-track");
+
+    if (!track) return;
+
+    const username = "swyaeta";
+
+    const skip = [
+        "swyaeta",
+        "port1",
+        "keepsy",
+        "pulsenepal",
+        "pulse-nepal",
+        "2d-snowrun",
+        "snow-run",
+        "puffer-sticks",
+        "vstrings"
+    ];
+
+    let repos = [];
+
+    try {
+        const saved = localStorage.getItem("swyaeta_repos_v1");
+
+        if (saved) {
+            const data = JSON.parse(saved);
+
+            if (Date.now() - data.ts < 15 * 60 * 1000 && Array.isArray(data.data)) {
+                repos = data.data;
+            }
+        }
+
+        if (repos.length === 0) {
+            const response = await fetch(
+                `https://api.github.com/users/${username}/repos?sort=updated&per_page=100&type=owner`
+            );
+
+            if (!response.ok) throw new Error("Error");
+
+            repos = await response.json();
+
+            localStorage.setItem(
+                "swyaeta_repos_v1",
+                JSON.stringify({
+                    ts: Date.now(),
+                    data: repos
+                })
+            );
+        }
+
+    } catch (error) {
+        console.log("GitHub projects could not load:", error);
+        return;
+    }
+
+    repos.forEach(function(repo) {
+        if (!repo || repo.fork || skip.includes(repo.name.toLowerCase())) return;
+
+        const card = document.createElement("div");
+        card.className = "pro-card";
+
+        const bar = document.createElement("div");
+        bar.className = "top1";
+
+        const title = document.createElement("h3");
+        title.textContent = repo.name.replace(/[-_]+/g, " ");
+
+        const desc = document.createElement("div");
+        desc.className = "pro-desc";
+
+        const language = repo.language ? " [" + repo.language + "]" : "";
+
+        desc.textContent =
+            (repo.description || "Built by swyaeta — check out the repo on GitHub.") +
+            language;
+
+        const box = document.createElement("div");
+        box.className = "try-btn";
+
+        const link = document.createElement("a");
+
+        let website = repo.homepage ? repo.homepage.trim() : "";
+
+        if (website && !website.startsWith("http")) {
+            website = "https://" + website;
+        }
+
+        if (!website && repo.has_pages) {
+            website = `https://${username}.github.io/${repo.name}/`;
+        }
+
+        link.href = website || repo.html_url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = website ? "Try" : "Code";
+
+        box.appendChild(link);
+
+        card.appendChild(bar);
+        card.appendChild(title);
+        card.appendChild(desc);
+        card.appendChild(box);
+
+        track.appendChild(card);
+    });
+}
+
+getProjects();
