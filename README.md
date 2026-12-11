@@ -17,6 +17,7 @@
 
 <img width="1340" height="572" alt="Screenshot (2143)" src="https://github.com/user-attachments/assets/e720608a-6a5d-4f0a-abfc-e8fe9dc59978" />
 
+### auto adds there
 <img width="1273" height="770" alt="Screenshot (2145)" src="https://github.com/user-attachments/assets/c25a79d6-5176-4383-ba86-cde525cd66e5" />
 
 ## Built With
