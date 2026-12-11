@@ -4,10 +4,9 @@
     box-sizing: border-box;
 }
 
-
 body {
     margin: 0;
-    min-height: 1520px;
+    min-height: 100vh;
     background-color: #f5f2eb;
     font-family: "Arial Black", Arial, sans-serif;
     background-image:
@@ -43,8 +42,7 @@ body {
 }
 
 .learn {
-    width: 75%;
-    max-width: 1100px;
+    width: 80%;
     background-color: #faf9e2;
     margin: 180px auto;
     padding-bottom: 28px;
@@ -62,7 +60,7 @@ body {
 
 h5 {
     font-size: clamp(1.7rem, 4vw, 2.8rem);
-    font-family: 'Monoton', cursive;    
+    font-family: 'Monoton', cursive;
     color: rgb(188, 102, 209);
     text-align: center;
     margin: 18px 12px 12px;
@@ -71,9 +69,9 @@ h5 {
 
 p {
     color: rgb(0, 0, 0);
-    font-family:  Arial Black;
+    font-family: Arial, sans-serif;
     font-weight: 700;
-    font-size: 14px;
+    font-size: clamp(14px, 1.1vw, 18px);
     line-height: 1.65;
     margin: 12px auto;
     padding: 0 24px;
@@ -91,7 +89,6 @@ h6 {
 
 .learn2 {
     width: 100%;
-    max-width: none;
     background-color: #f2d0d8;
     margin: 36px 0;
     padding-bottom: 32px;
@@ -109,7 +106,7 @@ h6 {
 }
 
 h3 {
-    font-size: 1.45rem;
+    font-size: clamp(1.2rem, 1.6vw, 1.8rem);
     font-family: 'Audiowide', sans-serif;
     color: rgb(172, 113, 165);
     margin: 14px auto 10px;
@@ -150,7 +147,7 @@ h3 {
 .image-switch img {
     width: 100%;
     height: 100%;
-    object-fit: fill;
+    object-fit: cover;
     margin: 0;
     transition: opacity 0.4s ease;
     display: block;
@@ -182,7 +179,7 @@ h3 {
     background-color: white;
     text-align: center;
     color: rgb(172, 113, 165);
-    font-family: arial black;
+    font-family: Arial, sans-serif;
     font-size: 0.8rem;
     line-height: 1.45;
     flex-grow: 1;
@@ -229,43 +226,12 @@ a {
     margin: 0;
 }
 
-@media (max-width: 600px) {
-    .learn {
-        width: 94%;
-        margin: 18px auto;
-    }
-
-    .learn2 {
-        width: 100%;
-        margin: 24px 0;
-    }
-
-    p {
-        font-size: 13px;
-        padding: 0 14px;
-    }
-
-    .learn2 .projects-track {
-        gap: 24px;
-        padding: 12px 18px 20px;
-    }
-
-    .pro1,
-    .pro2,
-    .pro3,
-    .pro4,
-    .pro5 {
-        flex: 0 0 240px;
-        width: 240px;
-    }
-}
-
 .sayings {
-    width: 20%;
+    width: 230px;
     padding: 12px;
     background-color: white;
     position: absolute;
-    top: 1%;
+    top: 2%;
     left: 5%;
     border: 5px solid rgb(255, 245, 152);
     text-align: center;
@@ -277,11 +243,186 @@ a {
     font-size: 14px;
 }
 
-.sayings button{
+.sayings button {
     background-color: rgb(244, 150, 202);
     color: white;
     border: 2px solid pink;
     padding: 7px 15px;
     cursor: pointer;
     font-family: cursive;
+}
+
+
+@media (min-width: 1200px) {
+    .learn {
+        width: 84%;
+        padding-bottom: 36px;
+    }
+
+    .learn2 .projects-track {
+        gap: 38px;
+        padding: 18px 4% 28px;
+    }
+
+    .pro1,
+    .pro2,
+    .pro3,
+    .pro4,
+    .pro5 {
+        flex-basis: 300px;
+        width: 300px;
+    }
+
+    .p1,
+    .p2,
+    .p3,
+    .p4,
+    .p5 {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    .sayings {
+        width: 260px;
+        padding: 14px;
+    }
+
+    #message {
+        font-size: 16px;
+    }
+}
+
+
+@media (min-width: 1600px) {
+    .learn {
+        width: 88%;
+    }
+
+    .learn2 .projects-track {
+        gap: 44px;
+    }
+
+    .pro1,
+    .pro2,
+    .pro3,
+    .pro4,
+    .pro5 {
+        flex-basis: 340px;
+        width: 340px;
+    }
+
+    .top {
+        height: 30px;
+    }
+
+    .top1 {
+        height: 22px;
+    }
+
+    .p1,
+    .p2,
+    .p3,
+    .p4,
+    .p5 {
+        font-size: 1rem;
+        line-height: 1.55;
+    }
+
+    a {
+        font-size: 1.05rem;
+    }
+
+    .sayings {
+        width: 290px;
+        padding: 16px;
+    }
+
+    #message {
+        font-size: 17px;
+    }
+}
+
+
+@media (max-width: 900px) {
+    .learn {
+        width: 90%;
+        margin: 150px auto 60px;
+    }
+
+    .learn2 {
+        width: 100%;
+        margin: 24px 0;
+    }
+
+    .learn2 .projects-track {
+        gap: 24px;
+        padding: 12px 20px 20px;
+    }
+
+    .sayings {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 600px) {
+    .learn {
+        width: 94%;
+        margin: 150px auto 36px;
+        padding-bottom: 20px;
+    }
+
+    .top {
+        height: 18px;
+    }
+
+    p {
+        font-size: 13px;
+        padding: 0 14px;
+    }
+
+    h5 {
+        font-size: clamp(1.5rem, 7vw, 2rem);
+    }
+
+    h6 {
+        font-size: clamp(1.5rem, 7vw, 2.1rem);
+    }
+
+    .learn2 {
+        width: 100%;
+        margin: 24px 0;
+    }
+
+    .learn2 .projects-track {
+        gap: 20px;
+        padding: 12px 16px 20px;
+    }
+
+    .pro1,
+    .pro2,
+    .pro3,
+    .pro4,
+    .pro5 {
+        flex: 0 0 240px;
+        width: 240px;
+    }
+
+    .sayings {
+        width: 75%;
+        max-width: 280px;
+        top: 2%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 8px;
+    }
+
+    #message {
+        font-size: 13px;
+    }
+
+    .sayings button {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
 }

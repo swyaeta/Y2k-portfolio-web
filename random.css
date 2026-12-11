@@ -1,8 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Monoton&family=Orbitron:wght@400;700;900&display=swap');
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    min-height: 1520px;
+    min-height: 100vh;
     background-color: #f5f2eb;
     font-family: "Arial Black", Arial, sans-serif;
     background-image:
@@ -38,43 +42,47 @@ body {
 }
 
 h3 {
-    font-size: 250%;
+    font-size: clamp(2rem, 3.5vw, 3.4rem);
     font-family: 'Monoton', cursive;
     color: #f8ee83;
     text-shadow: 2px 2px 0px #ffffff, 4px 4px 0px #5c0a38;
-    margin-top: 20px;
+    margin: 28px 12px 18px;
     text-align: center;
+    font-weight: normal;
 }
 
 p {
     color: #0a0202;
-    margin-top: -20px;
+    margin: 0 auto 20px;
+    padding: 0 16px;
+    max-width: 90%;
     text-align: center;
     font-family: 'Monoton', cursive;
+    font-size: clamp(0.85rem, 1.1vw, 1.05rem);
+    line-height: 1.6;
 }
 
 h4 {
-    font-size: 120%;
+    font-size: clamp(1rem, 1.3vw, 1.25rem);
     font-family: cursive;
     color: #5c0a38;
     text-align: center;
-    margin: 10px 0 0 0;
+    margin: 10px 0 0;
 }
 
 .polaroid {
     background: #ffffff;
     border: 3px solid #faf4ad;
     box-shadow: 6px 6px 0px #f8ee83;
-    padding: 12px 12px 15px 12px;
+    padding: 12px 12px 15px;
     width: 260px;
-    box-sizing: border-box;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     cursor: pointer;
 }
 
 .photo-box {
     width: 100%;
-    height: 220px;
+    aspect-ratio: 1.18 / 1;
     border: 2px solid #1a0933;
     overflow: hidden;
 }
@@ -92,6 +100,7 @@ h4 {
     min-height: 1200px;
 }
 
+/* Desktop photo arrangement */
 .pic1 {
     position: absolute;
     top: 100px;
@@ -164,21 +173,58 @@ h4 {
     margin: 0;
 }
 
+/* Larger desktop screens */
+@media (min-width: 1200px) {
+    .polaroid {
+        width: 290px;
+        padding: 14px 14px 18px;
+    }
+
+    .random {
+        min-height: 1320px;
+    }
+
+    .pic1 { left: 10%; }
+    .pic2 { left: 39%; }
+    .pic3 { left: 68%; }
+    .pic4 {
+        top: 520px;
+        left: 39%;
+    }
+}
+
+/* Extra-wide screens */
+@media (min-width: 1600px) {
+    .polaroid {
+        width: 320px;
+        padding: 16px 16px 20px;
+    }
+
+    .random {
+        min-height: 1450px;
+    }
+
+    .pic4 {
+        top: 560px;
+    }
+}
+
+/* Tablet and mobile: stack the photos */
 @media (max-width: 900px) {
     body {
-        min-height: auto;
+        min-height: 100vh;
         padding-bottom: 60px;
     }
 
     h3 {
-        font-size: 180%;
+        font-size: clamp(1.8rem, 6vw, 2.5rem);
         padding: 0 12px;
     }
 
     p {
-        margin-top: -8px;
-        padding: 0 12px;
-        font-size: 85%;
+        margin: 0 auto 18px;
+        padding: 0 14px;
+        font-size: 0.9rem;
     }
 
     .random {
@@ -189,41 +235,51 @@ h4 {
         align-items: center;
         gap: 28px;
         margin-top: 28px;
-        padding: 0 16px;
-        box-sizing: border-box;
+        padding: 0 16px 40px;
     }
 
     .pic1,
     .pic2,
     .pic3,
     .pic4 {
-        position: static;
+        position: relative;
         top: auto;
         left: auto;
-        width: 100%;
-        max-width: 280px;
+        width: min(100%, 300px);
     }
 
-    .pic1 {
-        transform: rotate(-2deg);
-    }
-
-    .pic2 {
-        transform: rotate(2deg);
-    }
-
-    .pic3 {
-        transform: rotate(-1.5deg);
-    }
-
-    .pic4 {
-        transform: rotate(1.5deg);
-    }
+    .pic1 { transform: rotate(-2deg); }
+    .pic2 { transform: rotate(2deg); }
+    .pic3 { transform: rotate(-1.5deg); }
+    .pic4 { transform: rotate(1.5deg); }
 
     .pic1:hover,
     .pic2:hover,
     .pic3:hover,
     .pic4:hover {
         transform: scale(1.03) translateY(-4px);
+    }
+}
+
+@media (max-width: 600px) {
+    h3 {
+        font-size: 1.8rem;
+        margin-top: 20px;
+    }
+
+    p {
+        font-size: 0.8rem;
+    }
+
+    .polaroid {
+        width: min(100%, 270px);
+    }
+
+    .photo-box {
+        aspect-ratio: 1.18 / 1;
+    }
+
+    h4 {
+        font-size: 1rem;
     }
 }

@@ -42,8 +42,7 @@ body {
 }
 
 .main {
-    width: 80%;
-    max-width: 1120px;
+    width: 90%;
     height: 600px;
     background-color: #f7f7d8;
     position: relative;
@@ -582,5 +581,143 @@ h6 {
         height: 45px;
         margin-left: 8%;
         font-size: 14px;
+    }
+}
+
+
+@media (min-width: 1400px) {
+    .main {
+        width: 92%;
+        height: 680px;
+    }
+
+    h1 {
+        font-size: 60px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .box10 {
+        font-size: 15px;
+        min-height: 26px;
+    }
+
+    .box9 p {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .bgtxt1 {
+        font-size: 18px;
+    }
+
+    .box8 {
+        font-size: 15px;
+        min-height: 42px;
+    }
+
+    .box6 {
+        font-size: 20px;
+        min-height: 48px;
+    }
+
+    .box4 {
+        padding: 18px 16px;
+    }
+
+    h3 {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    h4 {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .bgtxt2 {
+        font-size: 32px;
+    }
+
+    .deco1 {
+        font-size: 16px;
+    }
+
+    .main5 a,
+    .main8 a {
+        font-size: 24px;
+    }
+
+    a {
+        font-size: 17px;
+    }
+
+    .counter p {
+        font-size: 16px;
+    }
+
+    .clock {
+        font-size: 21px;
+    }
+
+    h5 {
+        font-size: 25px;
+    }
+
+    h6 {
+        font-size: 18px;
+    }
+}
+
+/* EXTRA-WIDE DESKTOPS */
+@media (min-width: 1800px) {
+    .main {
+        width: 94%;
+        height: 720px;
+    }
+
+    h1 {
+        font-size: 66px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .box10,
+    .box9 p,
+    .box8 {
+        font-size: 17px;
+    }
+
+    .box6 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    .bgtxt1 {
+        font-size: 20px;
+    }
+
+    .bgtxt2 {
+        font-size: 36px;
+    }
+
+    .main5 a,
+    .main8 a {
+        font-size: 27px;
+    }
+
+    a {
+        font-size: 19px;
     }
 }
