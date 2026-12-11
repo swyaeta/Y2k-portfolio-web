@@ -67,8 +67,12 @@ setInterval(() => {
 
 
 async function getSaying() {
-    const response = await fetch("https://port1-1-kmbb.onrender.com/sayings");
-    const message = await response.text();
-
-    document.getElementById("message").textContent = message;
+    try {
+        const response = await fetch("https://port1-1-kmbb.onrender.com/sayings");
+        const message = await response.text();
+        document.getElementById("message").textContent = message;
+    } catch (error) {
+        console.log(error);
+        document.getElementById("message").textContent = "Oops! Something went wrong.";
+    }
 }
